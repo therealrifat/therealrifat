@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/resume",
+      "destination": "youtube.com",
+      "permanent": false
+    }
+  ]
+}
