@@ -5,7 +5,7 @@
     "roles": ["MERN Stack Developer", "React and NextJs Specialist"],
     "tagline": "I build modern, fast and scalable web applications with MongoDB, Express, React & Node.js.",
     "photo": "https://i.ibb.co.com/x8Dc8yXC/Chat-GPT-Image-Sep-27-2026-10-17-08-AM.png",
-    "resume": "https://drive.google.com/file/d/1UjATa54XoTeWWOx25j9YaI6x_EXVmXHG/view?usp=sharing",
+    "resume": "https://drive.google.com/uc?export=download&id=1UjATa54XoTeWWOx25j9YaI6x_EXVmXHG",
     "location": "Bagerhat, Khulna, Bangladesh"
   },
   "socials": [
@@ -81,6 +81,80 @@
   ],
   "experience": [],
   "projects": [
+   {
+  "id": "RentalLagbe",
+  "name": "Rental Lagbe",
+  "image": "https://i.ibb.co.com/SDvYKB0Q/rentallagbe.png",
+  "tech": [
+    "Next.js 16",
+    "React 19",
+    "Tailwind CSS 4",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "Better Auth",
+    "Stripe",
+    "Shadcn UI",
+    "Framer Motion",
+    "Lucide React"
+  ],
+  "shortDescription": "A full-stack equipment rental marketplace connecting equipment owners with customers through seamless booking and secure online payments.",
+  "description": "Rental Lagbe is a full-stack equipment rental marketplace designed to connect equipment owners with customers across Bangladesh. Customers can browse equipment by category, location, rental period, and price, view detailed listings, select rental dates and quantities, and calculate rental costs automatically. The platform includes dedicated dashboards for customers, equipment owners, and administrators, along with authentication using Better Auth (Email/Password and Google Sign-in), equipment management, booking workflows, and Stripe Checkout integration for secure online payments. Owners can manage their equipment listings, while customers can track their rental history and manage their profiles. The application features a responsive interface built with Next.js and Tailwind CSS, supported by a REST API developed using Express.js and MongoDB.",
+  "liveLink": "https://rental-lagbe-therealrifat.vercel.app/",
+  "repoLink": "https://github.com/therealrifat/rental-lagbe-therealrifat",
+  "backendRepoLink": "https://github.com/therealrifat/rental-lagbe-server",
+  "challenges": [
+    "Implementing role-based access and separate dashboards for customers, equipment owners, and administrators.",
+    "Building a reliable booking workflow with rental date selection, quantity management, and automatic price calculation.",
+    "Integrating Stripe Checkout and handling payment success and booking confirmation.",
+    "Managing authentication and Google Sign-in using Better Auth with MongoDB.",
+    "Connecting the Next.js frontend with the Express.js REST API and managing application data consistently."
+  ],
+  "futurePlans": [
+    "Complete the integration of remaining equipment listings and rental history with the live backend API.",
+    "Implement real-time booking availability and prevent overlapping equipment reservations.",
+    "Add email notifications for booking confirmations, payment updates, and rental status changes.",
+    "Introduce equipment reviews and ratings for customers.",
+    "Improve the admin dashboard with analytics, reporting, and advanced management tools."
+  ]
+},
+{
+  "id": "BondHub",
+  "name": "BondHub",
+  "image": "https://i.ibb.co.com/6c0CpJ0T/Screenshot-2026-12-03-090711.png",
+  "tech": [
+    "Next.js",
+    "React",
+    "Tailwind CSS",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "Better Auth",
+    "Google OAuth",
+    "Lucide React",
+    "React Hot Toast"
+  ],
+  "shortDescription": "A social development platform that connects volunteers and organizers to create, discover, and participate in community welfare events.",
+  "description": "BondHub is a full-stack social development events platform designed to connect volunteers, event organizers, and communities through meaningful social welfare initiatives. Users can discover upcoming events, create and manage their own initiatives, and participate in community activities such as blood donation campaigns, winter clothing drives, food distribution, tree plantation programs, and educational support events. The platform features secure authentication with Better Auth using Email/Password and Google OAuth, personalized dashboards for managing created and joined events, and a responsive interface with Light and Dark Mode. The frontend is built with Next.js and Tailwind CSS, while the backend uses Express.js and MongoDB to manage event data and application operations.",
+  "liveLink": "https://hermione-a08-client.vercel.app/",
+  "repoLink": "https://github.com/therealrifat/hermione-a08-client",
+  "backendRepoLink": "https://github.com/therealrifat/hermione-a08-server",
+  "challenges": [
+    "Implementing secure authentication with Better Auth and Google OAuth.",
+    "Building event creation, updating, deletion, and participation workflows.",
+    "Preventing duplicate participation when users join the same event multiple times.",
+    "Managing user-specific events and joined events through personalized dashboards.",
+    "Synchronizing frontend interactions with the Express.js backend and MongoDB database."
+  ],
+  "futurePlans": [
+    "Implement real-time notifications for event updates and participation activities.",
+    "Add volunteer registration limits and event capacity management.",
+    "Introduce event reviews, ratings, and feedback.",
+    "Add location-based event discovery and advanced filtering.",
+    "Build an admin dashboard for platform moderation and community management.",
+    "Implement email notifications for event registration and important updates."
+  ]
+},
     {
       "id": "bazardor",
       "name": "BAZAR-DOR",
