@@ -155,26 +155,42 @@
     "Implement email notifications for event registration and important updates."
   ]
 },
-    {
-      "id": "bazardor",
-      "name": "BAZAR-DOR",
-      "image": "https://media.licdn.com/dms/image/v2/D5622AQG9PuHjv6T9iw/feedshare-shrink_1280/B56aFS.iMKGkAM-/0/1792393487346?e=1793836800&v=beta&t=9Zruo-zeDQAGCWYn48a_ZRJqOMnbC0ohB8BzBI6d00E",
-      "tech": ["NextJs", "Tailwind CSS", "Node.js", "Hero UI", "Hot Toast"],
-      "shortDescription": "The current market prices for your daily essentials at a glance",
-      "description": "BazarDor is a modern, user-friendly platform that allows users to easily view the current market prices of essential daily commodities—such as rice, lentils, oil, vegetables, fish, meat, eggs, and spices—all in one place. Through this app, users can conveniently track daily price fluctuations, the percentage of price increases or decreases, and detailed market-specific information.",
-      "liveLink": "https://bazar-dor-a07.vercel.app/",
-      "repoLink": "https://github.com/therealrifat/Bazar-Dor-A07",
-      "challenges": [
-        "Implementing smooth drag-and-drop across columns while keeping state in sync with the backend",
-        "Designing a secure JWT auth flow with refresh tokens",
-        "Optimizing re-renders in a large board with hundreds of cards"
-      ],
-      "futurePlans": [
-        "Real-time collaboration with Socket.io",
-        "File attachments and comments on tasks",
-        "A mobile app version with React Native"
-      ]
-    },
+   
+{
+  "id": "BazarDor",
+  "name": "Bazar Dor",
+  "image": "https://i.ibb.co.com/7Ngv2znB/Screenshot-2026-12-03-092123.png",
+  "tech": [
+    "Next.js",
+    "React",
+    "Tailwind CSS",
+    "Hero UI",
+    "DaisyUI",
+    "Better Auth",
+    "MongoDB",
+    "React Hot Toast"
+  ],
+  "shortDescription": "A Bangla-first market price tracking platform that helps users monitor daily essential commodity prices and compare market rates across Bangladesh.",
+  "description": "Bazar Dor is a modern and user-friendly market price tracking platform designed to help people in Bangladesh stay informed about the prices of everyday essential commodities. Users can explore daily prices of rice, lentils, oil, vegetables, fish, meat, eggs, dairy products, and spices in one place. The platform highlights daily price fluctuations with percentage-based increase and decrease indicators, helping users identify which products have become more expensive or affordable. It features category-based product browsing, market-wise price comparisons, and detailed product information, including minimum, maximum, and average prices. Users can also securely sign up and sign in to access protected product details and manage their profiles. The application provides a responsive and intuitive interface with Bengali language support, making daily market information more accessible to local consumers.",
+  "liveLink": "https://bazar-dor-a07.vercel.app/",
+  "repoLink": "https://github.com/therealrifat/Bazar-Dor-A07",
+  "challenges": [
+    "Implementing dynamic price fluctuation calculations to display daily percentage increases and decreases accurately.",
+    "Organizing essential commodities into categories with efficient browsing and filtering functionality.",
+    "Displaying market-wise price comparisons with minimum, maximum, and average price calculations.",
+    "Implementing secure authentication and protected routes using Better Auth.",
+    "Designing a responsive Bengali-first interface with readable local currency and measurement units."
+  ],
+  "futurePlans": [
+    "Integrate reliable real-time market price data from verified sources.",
+    "Add interactive charts to visualize historical commodity price trends.",
+    "Introduce location-based market discovery and price comparisons.",
+    "Implement price alerts to notify users when commodity prices increase or decrease.",
+    "Add a personal dashboard for saving favorite products and tracking price changes.",
+    "Improve market data accuracy with regular automated updates."
+  ]
+},
+
     {
       "id": "fitlog",
       "name": "Fit-Log",
